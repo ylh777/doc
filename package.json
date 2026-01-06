@@ -1,0 +1,20 @@
+{
+  "name": "docsify-docs",
+  "version": "1.0.0",
+  "description": "Docsify 文档站点",
+  "scripts": {
+    "serve": "docsify serve .",
+    "start": "docsify serve . -p 3000",
+    "dev": "docsify serve . -p 3000 --open"
+  },
+  "keywords": [
+    "docsify",
+    "documentation",
+    "docs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "docsify-cli": "^4.4.4"
+  }
+}
